@@ -115,6 +115,7 @@ more on [API documentation](https://pvoutput.org/help/api_specification.html#add
 -->
 ### **WORK IN PROGRESS**
 * (René) update dependencies
+* (copilot) issue #450: Return PVOutput dates as YYYY-MM-DD for
 
 ### 2.0.1 (2026-09-12)
 * (René) update dependencies

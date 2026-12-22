@@ -261,14 +261,12 @@ export default class pvoutput extends Base {
 
 	toDate(sDate: string): string {
 
-		//yyyymmdd 20250608
+		// PVOutput date format: yyyymmdd
 		const year = sDate.slice(0, 4);
 		const month = sDate.slice(4, 6);
 		const day = sDate.slice(6, 8);
 
-		const oDate = new Date(`${year}-${month}-${day}`);
-
-		return oDate.toLocaleDateString();
+		return `${year}-${month}-${day}`;
 	}
 
 	ShowError(error: any): void {

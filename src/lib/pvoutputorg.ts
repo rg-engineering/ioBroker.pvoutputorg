@@ -134,8 +134,13 @@ export default class pvoutput extends Base {
 				*/
 
 				const data = buffer.data.split(",");
+				const date = this.toDate(data[0]);
+				const lastUpdateTime = new Date(`${date}T${data[1]}`).getTime();
+				if (!Number.isNaN(lastUpdateTime) && lastUpdateTime < Date.now() - 48 * 60 * 60 * 1000) {
+					this.logError("too old data, last update " + date + " " + data[1]);
+				}
 
-				await this.adapter.setState(SystemName + ".Status.Date", { ack: true, val: this.toDate(data[0]) });
+				await this.adapter.setState(SystemName + ".Status.Date", { ack: true, val: date });
 				await this.adapter.setState(SystemName + ".Status.Time", { ack: true, val: data[1] });
 				await this.adapter.setState(SystemName + ".Status.EnergyGeneration", { ack: true, val: Number(data[2]) });
 				await this.adapter.setState(SystemName + ".Status.PowerGeneration", { ack: true, val: Number(data[3]) });

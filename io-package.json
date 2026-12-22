@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "pvoutputorg",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "news": {
+      "2.1.0": {
+        "en": "update dependencies\nissue #450: Return PVOutput dates as YYYY-MM-DD for\nissue #449: Log an error when the last PVOutput update is older than 48 hours",
+        "de": "Abhängigkeiten updaten\nAusgabe #450: PV-Daten als JJJJ-MM-TT zurückgeben für\nProblem #449: Fehler melden, wenn das letzte PvOutput-Update älter als 48 h ist",
+        "ru": "обновить зависимости\nпроблема #450: Возвращайте даты вывода PV в виде YYYY-MM-DD для\nпроблема #449: регистрируйте ошибку, когда последнее обновление PVOutput прошло более 48 часов",
+        "pt": "atualizar dependências\nedição #450: Retorne datas de saída PV em YYYY-MM-DD para\nproblema #449: Registre um erro na última atualização do PVOutput",
+        "nl": "afhankelijkheden bijwerken\nProbleem #450: Retourneer de PV-outputdatums als JJJJ-MM-DD voor\nProbleem #449: Een fout registreren wanneer de laatste PVOutput-update ouder is dan 48 uur",
+        "fr": "mettre à jour les dépendances\nnuméro #450 : Renvoie les dates de sortie PV au format YYYY-MM-DD pour\nproblème #449 : Enregistrer une erreur après 48 heures de PvOutput",
+        "it": "aggiorna dipendenze\nnumero #450: Restituisce PVoutput come AAAA-MM-GG per\nnumero #449: segnala un errore se PVOutput è più vecchio di 48 ore",
+        "es": "actualizar dependencias\nnúmero #450: Devuelve las fechas de salida como YYYY-MM-DD para\nnúmero #449: Registrar un error si la última actualización de PVOutput tiene más de 48 horas",
+        "pl": "aktualizuj zależności\nproblem #450: Zwraca daty PvOutput jako RRRR-MM-DD dla\nproblem #449: Rejestracja błędu, gdy ostatnia aktualizacja PvOutput jest starsza niż 48 godzin",
+        "uk": "оновлення залежностей\nвипуск #450: Повернути дати PvOutput як РРРРР-ММ-ДД для\nПроблема #449: Зареєструйте помилку, коли останнє оновлення PvOutput старше 48 годин",
+        "zh-cn": "更新依赖关系\n问题 #450: 将 pvOutput 日期返回为 YYYY-MM-DD\n问题 #449：当上次 pvOutput 更新超过 48 小时时记录错误"
+      },
       "2.0.1": {
         "en": "update dependencies",
         "de": "Abhängigkeiten updaten",
@@ -80,19 +93,6 @@
         "pl": "aktualizacja zależności + zmiany w oparciu o sprawdzacz adaptera",
         "uk": "оновлення залежності + зміни на основі перевірки адаптера",
         "zh-cn": "根据适配器检查器更新依赖性+变化"
-      },
-      "1.9.3": {
-        "en": "update dependencies\nnew testing",
-        "de": "aktualisierung der abhängigkeiten\nneue tests",
-        "ru": "обновление зависимостей\nновые испытания",
-        "pt": "atualizar dependências\nnovos testes",
-        "nl": "afhankelijkheden bijwerken\nnieuwe tests",
-        "fr": "mettre à jour les dépendances\nnouveaux essais",
-        "it": "aggiornamento dipendenze\nnuovi test",
-        "es": "dependencias de actualización\nnuevas pruebas",
-        "pl": "aktualizacji zależności\nnowe badania",
-        "uk": "оновлення залежності\nновий тест",
-        "zh-cn": "更新依赖关系\n新测试"
       }
     },
     "titleLang": {

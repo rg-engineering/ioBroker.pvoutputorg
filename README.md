@@ -113,7 +113,7 @@ more on [API documentation](https://pvoutput.org/help/api_specification.html#add
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.1.0 (2026-12-22)
 * (René) update dependencies
 * (copilot) issue #450: Return PVOutput dates as YYYY-MM-DD for
 * (copilot) issue #449: Log an error when the last PVOutput update is older than 48 hours
@@ -132,9 +132,6 @@ more on [API documentation](https://pvoutput.org/help/api_specification.html#add
 
 ### 1.9.6 (2025-10-26)
 * (René) bug fix sentry
-
-### 1.9.5 (2025-10-21)
-* (René) update dependencies + changes based on adapter checker
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
